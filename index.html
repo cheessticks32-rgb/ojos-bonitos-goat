@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ojos Bonitos by Valerie</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: "Helvetica Neue", Arial, sans-serif;
+        background: linear-gradient(135deg, #120018, #ffb6c1, #c084fc);
+        color: white;
+    }
+
+    .hero {
+        text-align: center;
+        padding: 60px 20px 30px;
+    }
+
+    .logo-img {
+        width: 220px;
+        max-width: 80%;
+        margin-bottom: 15px;
+        filter: drop-shadow(0 0 20px rgba(255,105,180,0.6));
+    }
+
+    .subtitle {
+        font-size: 16px;
+        opacity: 0.85;
+        letter-spacing: 2px;
+    }
+
+    .btn {
+        margin-top: 20px;
+        padding: 14px 30px;
+        border-radius: 30px;
+        border: none;
+        cursor: pointer;
+        font-weight: bold;
+        color: white;
+        background: linear-gradient(90deg, #ff69b4, #c084fc);
+        transition: 0.3s;
+        display: inline-block;
+        text-decoration: none;
+    }
+
+    .btn:hover {
+        transform: scale(1.05);
+    }
+
+    .section {
+        max-width: 900px;
+        margin: auto;
+        padding: 20px;
+        text-align: center;
+    }
+
+    .card {
+        background: rgba(255,255,255,0.12);
+        padding: 25px;
+        margin: 20px auto;
+        width: 90%;
+        max-width: 500px;
+        border-radius: 20px;
+        backdrop-filter: blur(15px);
+        box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+    }
+
+    footer {
+        text-align: center;
+        padding: 25px;
+        font-size: 13px;
+        opacity: 0.8;
+    }
+</style>
+</head>
+
+<body>
+
+<!-- HERO -->
+<div class="hero">
+    <img src="logo.png" class="logo-img">
+
+    <div class="subtitle">Luxury Lash Studio • Compton, California</div>
+
+    <a class="btn" href="#" onclick="openModal()">Book Now ✨</a>
+</div>
+
+<!-- INFO -->
+<div class="section">
+
+    <div class="card">
+        <h3>📍 Location</h3>
+        <p>Compton, California</p>
+    </div>
+
+    <div class="card">
+        <h3>Luxury Lash Packages</h3>
+        <p>Package 1 — $50 (Natural Set)</p>
+        <p>Package 2 — $65 (Hybrid Set)</p>
+        <p>Package 3 — $85 (Volume Set)</p>
+    </div>
+
+    <div class="card">
+        <h3>About Valerie</h3>
+        <p>
+        Hello my name is Valerie. I had an interest in learning how to do lashes and my mom believed in me and I want to thank her for always being there for me and supporting me with my ideas.
+        </p>
+    </div>
+
+    <div class="card">
+        <h3>Contact</h3>
+        <p>Instagram: @ojosbontios</p>
+        <p>Phone: 1 (323) 849-6124</p>
+    </div>
+
+</div>
+
+<footer>
+    © 2026 Ojos Bonitos by Valerie • Luxury Lash Studio
+</footer>
+
+<!-- POPUP -->
+<div id="modal" style="display:none; position:fixed; top:0; left:0; width:100%; height:100%; background:rgba(0,0,0,0.7);">
+    
+    <div style="background:#1b001f; margin:10% auto; padding:25px; width:90%; max-width:400px; border-radius:20px; text-align:center;">
+        
+        <h2>Book Appointment</h2>
+
+        <a class="btn" href="https://calendly.com/" target="_blank">
+            Schedule Appointment 📅
+        </a>
+
+        <br><br>
+
+        <a class="btn" href="https://buy.stripe.com/" target="_blank">
+            Pay Deposit 💳
+        </a>
+
+        <br><br>
+
+        <a class="btn" href="https://instagram.com/ojosbontios" target="_blank">
+            DM on Instagram 💬
+        </a>
+
+        <br><br>
+
+        <button class="btn" onclick="closeModal()">Close</button>
+    </div>
+</div>
+
+<script>
+function openModal() {
+    document.getElementById("modal").style.display = "block";
+}
+
+function closeModal() {
+    document.getElementById("modal").style.display = "none";
+}
+
+window.onclick = function(event) {
+    let modal = document.getElementById("modal");
+    if (event.target == modal) {
+        modal.style.display = "none";
+    }
+}
+</script>
+
+</body>
+</html>
